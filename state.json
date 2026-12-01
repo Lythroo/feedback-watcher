@@ -155,7 +155,7 @@
     7302175333
    ],
    "adopted": true,
-   "gh_since": "2026-12-01T05:48:19Z",
+   "gh_since": "2026-12-01T08:58:21Z",
    "forum_comments": {
     "1565832489048744137": {
      "14": [
@@ -303,7 +303,7 @@
    "gh_comments": [],
    "adopted": true,
    "github": [],
-   "gh_since": "2026-12-01T05:48:35Z",
+   "gh_since": "2026-12-01T08:58:41Z",
    "curseforge": [
     "8139044",
     "8281566",
@@ -341,7 +341,7 @@
    "github": [
     6
    ],
-   "gh_since": "2026-12-01T05:48:46Z",
+   "gh_since": "2026-12-01T08:57:47Z",
    "forum_comments": {
     "1565832502667517993": {
      "6": [
@@ -351,7 +351,8 @@
    },
    "forum_backfill_skipped": {
     "1565832502667517993": []
-   }
+   },
+   "alert_github": true
   }
  },
  "heartbeat": "2026-12-01",
