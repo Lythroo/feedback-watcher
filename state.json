@@ -166,7 +166,7 @@
     7302175333
    ],
    "adopted": true,
-   "gh_since": "2026-12-10T21:05:34Z",
+   "gh_since": "2026-12-10T22:39:40Z",
    "forum_comments": {
     "1565832489048744137": {
      "14": [
@@ -320,7 +320,7 @@
    "gh_comments": [],
    "adopted": true,
    "github": [],
-   "gh_since": "2026-12-10T21:06:43Z",
+   "gh_since": "2026-12-10T22:39:33Z",
    "curseforge": [
     "8139044",
     "8281566",
@@ -344,7 +344,8 @@
      "8444824",
      "a4739327c30aed8d"
     ]
-   }
+   },
+   "alert_github": true
   },
   "lythroo/wavelength": {
    "threads": {
@@ -358,7 +359,7 @@
    "github": [
     6
    ],
-   "gh_since": "2026-12-10T21:06:46Z",
+   "gh_since": "2026-12-10T22:39:35Z",
    "forum_comments": {
     "1565832502667517993": {
      "6": [
@@ -368,7 +369,8 @@
    },
    "forum_backfill_skipped": {
     "1565832502667517993": []
-   }
+   },
+   "alert_github": true
   }
  },
  "heartbeat": "2026-12-10",
