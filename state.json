@@ -312,7 +312,8 @@
      "8702292"
     ]
    },
-   "alert_curseforge": true
+   "alert_curseforge": true,
+   "alert_github": true
   },
   "lythroo/falling-wind": {
    "threads": {},
@@ -320,7 +321,7 @@
    "gh_comments": [],
    "adopted": true,
    "github": [],
-   "gh_since": "2026-12-14T16:23:21Z",
+   "gh_since": "2026-12-14T16:24:38Z",
    "curseforge": [
     "8139044",
     "8281566",
