@@ -166,7 +166,7 @@
     7302175333
    ],
    "adopted": true,
-   "gh_since": "2026-12-13T23:56:47Z",
+   "gh_since": "2026-12-14T11:57:18Z",
    "forum_comments": {
     "1565832489048744137": {
      "14": [
@@ -311,7 +311,8 @@
      "8684567",
      "8702292"
     ]
-   }
+   },
+   "alert_curseforge": true
   },
   "lythroo/falling-wind": {
    "threads": {},
@@ -319,7 +320,7 @@
    "gh_comments": [],
    "adopted": true,
    "github": [],
-   "gh_since": "2026-12-13T23:57:03Z",
+   "gh_since": "2026-12-14T11:58:25Z",
    "curseforge": [
     "8139044",
     "8281566",
@@ -357,7 +358,7 @@
    "github": [
     6
    ],
-   "gh_since": "2026-12-13T23:57:15Z",
+   "gh_since": "2026-12-14T11:58:29Z",
    "forum_comments": {
     "1565832502667517993": {
      "6": [
@@ -370,7 +371,7 @@
    }
   }
  },
- "heartbeat": "2026-12-13",
+ "heartbeat": "2026-12-14",
  "discord": {
   "projects": {
    "lythroo/simple-blood": {
