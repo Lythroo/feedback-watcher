@@ -312,7 +312,8 @@
      "8702292"
     ]
    },
-   "alert_curseforge": true
+   "alert_curseforge": true,
+   "alert_github": true
   },
   "lythroo/falling-wind": {
    "threads": {},
@@ -320,7 +321,7 @@
    "gh_comments": [],
    "adopted": true,
    "github": [],
-   "gh_since": "2026-12-18T19:04:58Z",
+   "gh_since": "2026-12-18T19:07:28Z",
    "curseforge": [
     "8139044",
     "8281566",
@@ -344,8 +345,7 @@
      "8444824",
      "a4739327c30aed8d"
     ]
-   },
-   "alert_github": true
+   }
   },
   "lythroo/wavelength": {
    "threads": {
@@ -359,7 +359,7 @@
    "github": [
     6
    ],
-   "gh_since": "2026-12-18T19:05:03Z",
+   "gh_since": "2026-12-18T19:07:31Z",
    "forum_comments": {
     "1565832502667517993": {
      "6": [
@@ -369,8 +369,7 @@
    },
    "forum_backfill_skipped": {
     "1565832502667517993": []
-   },
-   "alert_github": true
+   }
   }
  },
  "heartbeat": "2026-12-18",
