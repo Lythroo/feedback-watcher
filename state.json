@@ -329,7 +329,8 @@
      "8684567",
      "8702292"
     ]
-   }
+   },
+   "alert_github": true
   },
   "lythroo/falling-wind": {
    "threads": {},
@@ -363,7 +364,8 @@
      "8444824",
      "a4739327c30aed8d"
     ]
-   }
+   },
+   "alert_github": true
   },
   "lythroo/wavelength": {
    "threads": {
