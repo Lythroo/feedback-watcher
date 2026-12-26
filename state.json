@@ -187,7 +187,7 @@
     8064329275
    ],
    "adopted": true,
-   "gh_since": "2026-12-26T14:33:25Z",
+   "gh_since": "2026-12-26T16:25:27Z",
    "forum_comments": {
     "1565832489048744137": {
      "14": [
@@ -351,7 +351,8 @@
      "8684567",
      "8702292"
     ]
-   }
+   },
+   "alert_github": true
   },
   "lythroo/falling-wind": {
    "threads": {},
@@ -359,7 +360,7 @@
    "gh_comments": [],
    "adopted": true,
    "github": [],
-   "gh_since": "2026-12-26T14:33:44Z",
+   "gh_since": "2026-12-26T16:26:43Z",
    "curseforge": [
     "100153850",
     "8139044",
@@ -399,7 +400,7 @@
    "github": [
     6
    ],
-   "gh_since": "2026-12-26T14:33:56Z",
+   "gh_since": "2026-12-26T16:26:54Z",
    "forum_comments": {
     "1565832502667517993": {
      "6": [
